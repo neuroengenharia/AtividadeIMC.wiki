@@ -8,5 +8,8 @@ Foram consideradas as seguintes condições:
 - Se o IMC é maior ou igual a 25.0 e menor ou igual a 30.0, o indivíduo está com o peso acima do normal.
 - Se o IMC é maior que 30.0, o indivíduo está muito acima do peso.
 
+## Fluxograma do programa
+![Fluxograma do programa](https://github.com/neuroengenharia/AtividadeIMC/blob/master/Fluxograma_ProjetoIMC.png)
+
 ## Linguagem de programação
 O programa foi desenvolvido utilizando linguagem de programação Python na versão 3.7.4
