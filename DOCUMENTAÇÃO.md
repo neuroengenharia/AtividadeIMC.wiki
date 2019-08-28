@@ -1,5 +1,5 @@
 ## Boas vindas
-Seja bem vindo ao programa de cálculo de Índice de Massa Corporal (IMC), através do peso e da altura é possível  realizar o cálculo do IMC e com base no resultado deste cálculo, verificar se o indivíduo está muito abaixo do peso, abaixo do peso normal, com o peso dentro do normal, acima do peso normal ou, muito acima do peso.
+Seja bem vindo ao programa de cálculo de Índice de Massa Corporal (IMC), através do peso e da altura é possível  realizar o cálculo do IMC e com base no resultado deste cálculo, verificar se o indivíduo está muito abaixo do peso, abaixo do peso normal, com o peso dentro do normal, acima do peso normal ou, muito acima do peso. O algoritmo segue os padrões de avaliação definidos pelo Ministério da Saude [(1)](http://www.saude.gov.br/artigos/804-imc/40509-imc-em-adultos).
 
 Foram consideradas as seguintes condições:
 - Se o IMC é menor que 17, o indivíduo está muito abaixo do peso.
